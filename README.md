@@ -22,8 +22,8 @@
     <div align= "center">  </div> 
     </div>
     <div align= "center"> 
-    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🏅 Stats </h2> <div align= "center"> <img src="https://github-readme-stats.vercel.app/api?username=miyaojin&bg_color=180,00000000,00000000&title_color=ea4335&text_color=ea4335"
-         /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=miyaojin&layout=compact&bg_color=180,00000000,00000000&title_color=ea4335&text_color=ea4335"
+    <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🏅 Stats </h2> <div align= "center"> <img src="https://github-readme-stats.vercel.app/api?username=miyaojin&theme=transparent"
+         /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=miyaojin&layout=compact&theme=transparent"
           /> </div> 
     </div>
     
